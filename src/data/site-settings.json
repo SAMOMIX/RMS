@@ -1,0 +1,171 @@
+{
+  "company": {
+    "name": "Rénovation Multi-Services (RMS)",
+    "shortName": "RMS",
+    "email": "contact@exemple.fr",
+    "phone": "+33 6 00 00 00 00",
+    "address": "12 rue de l'Exemple, 75000 Paris",
+    "siret": "000 000 000 00000",
+    "host": "Hébergeur à compléter",
+    "foundedAt": "2020",
+    "experience": "15+ ans d'expérience cumulée",
+    "zone": "Interventions partout en France",
+    "hours": "Lun - Sam : 8h00 - 19h00"
+  },
+  "hero": {
+    "title": "L'art de rénover, la précision d'un partenaire de confiance.",
+    "subtitle": "Electricité, plâtrerie, menuiserie et coordination de chantiers avec une exécution soignée, fluide et premium pour particuliers et professionnels.",
+    "cta": "Demander un devis"
+  },
+  "shortcuts": [
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "Infos",
+      "href": "/infos"
+    },
+    {
+      "label": "Actus",
+      "href": "/actus"
+    },
+    {
+      "label": "Devis",
+      "href": "/devis"
+    },
+    {
+      "label": "FAQ",
+      "href": "/services#faq"
+    }
+  ],
+  "featuredServices": [
+    {
+      "slug": "electricite",
+      "title": "Electricité",
+      "description": "Installations neuves, rénovations, domotique et éclairages techniques pensés pour durer.",
+      "image": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "slug": "platrerie",
+      "title": "Plâtrerie",
+      "description": "Cloisons, plafonds, isolation et finitions haut de gamme avec un vrai sens du détail.",
+      "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "slug": "menuiserie",
+      "title": "Menuiserie",
+      "description": "Agencements sur mesure, mobilier intégré et interventions intérieures comme extérieures.",
+      "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80"
+    }
+  ],
+  "services": [
+    {
+      "icon": "Zap",
+      "title": "Installation et rénovation électrique",
+      "description": "Mise en conformité, tableaux, réseaux, appareillages et optimisation énergétique."
+    },
+    {
+      "icon": "Droplets",
+      "title": "Second oeuvre sanitaire",
+      "description": "Préparation technique, alimentation et adaptation des espaces pour vos aménagements."
+    },
+    {
+      "icon": "DoorOpen",
+      "title": "Menuiserie intérieure et extérieure",
+      "description": "Portes, placards, habillages, terrasses et finitions sur mesure."
+    },
+    {
+      "icon": "Sofa",
+      "title": "Agencement sur mesure / mobilier intégré",
+      "description": "Solutions élégantes et fonctionnelles pensées autour de vos usages."
+    },
+    {
+      "icon": "PanelTop",
+      "title": "Travaux de plâtrerie",
+      "description": "Cloisons, plafonds, isolation et finitions nettes pour restructurer les volumes."
+    },
+    {
+      "icon": "LayoutGrid",
+      "title": "Revêtements de sols",
+      "description": "Préparation des supports et pose soignée pour un rendu durable."
+    },
+    {
+      "icon": "Cpu",
+      "title": "Domotique / automatisme",
+      "description": "Pilotage intelligent, confort d'usage et scénarios connectés."
+    },
+    {
+      "icon": "Lightbulb",
+      "title": "Éclairage médiographique",
+      "description": "Mises en lumière architecturales et techniques pour espaces de vie ou professionnels."
+    },
+    {
+      "icon": "ShieldCheck",
+      "title": "Maintenance et entretien",
+      "description": "Suivi, interventions préventives et assistance sur la durée."
+    },
+    {
+      "icon": "BriefcaseBusiness",
+      "title": "Coordination de chantiers",
+      "description": "Pilotage global, anticipation des interfaces et exécution maîtrisée."
+    }
+  ],
+  "about": {
+    "presentation": "RMS accompagne les projets de rénovation avec une approche exigeante, discrète et structurée. Chaque intervention cherche l'équilibre entre esthétique, performance et sérénité chantier.",
+    "team": "Une équipe polyvalente, réactive et engagée, capable de coordonner différents corps d'état tout en gardant une qualité d'exécution constante.",
+    "guarantees": "Assurances, respect des délais, devis détaillés et suivi humain du premier échange à la livraison."
+  },
+  "benefits": [
+    "Disponible 7j/7",
+    "Partout en France",
+    "Devis gratuit"
+  ],
+  "gallery": [
+    "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80"
+  ],
+  "testimonials": [
+    {
+      "name": "Claire M.",
+      "role": "Rénovation appartement",
+      "quote": "Une équipe rassurante, précise et très professionnelle. Le chantier a été fluide du début à la fin."
+    },
+    {
+      "name": "Karim D.",
+      "role": "Commerce indépendant",
+      "quote": "RMS a parfaitement coordonné les lots et livré un résultat propre, moderne et fonctionnel."
+    },
+    {
+      "name": "Sophie T.",
+      "role": "Maison familiale",
+      "quote": "Le devis était clair, les conseils pertinents et les finitions vraiment haut de gamme."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Intervenez-vous partout en France ?",
+      "answer": "Oui, RMS peut intervenir partout en France selon la nature du chantier et son planning."
+    },
+    {
+      "question": "Le devis est-il gratuit ?",
+      "answer": "Oui, l'étude initiale et la proposition commerciale sont fournies sans frais."
+    },
+    {
+      "question": "Pouvez-vous coordonner plusieurs corps d'état ?",
+      "answer": "Oui, la coordination de chantiers fait partie du savoir-faire RMS pour sécuriser délais et qualité."
+    },
+    {
+      "question": "Travaillez-vous avec des professionnels ?",
+      "answer": "Oui, RMS accompagne particuliers, commerces, bureaux et projets sur mesure."
+    }
+  ],
+  "contact": {
+    "facebook": "https://facebook.com",
+    "mapsEmbed": "https://www.google.com/maps?q=Paris&output=embed"
+  }
+}

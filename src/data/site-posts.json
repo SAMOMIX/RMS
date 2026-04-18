@@ -1,0 +1,46 @@
+[
+  {
+    "_id": "69e2e103be57a94f6266ba53",
+    "title": "Rénovation complète d'un espace de vie contemporain",
+    "excerpt": "Retour sur un chantier mêlant menuiserie sur mesure, lumière architecturale et finitions premium.",
+    "body": "Une intervention pensée dans le détail pour fluidifier les volumes, renforcer le confort d'usage et valoriser les matières.",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+    "publishedAt": "2026-03-18",
+    "__v": 0,
+    "createdAt": "2026-04-18T01:40:19.972Z",
+    "updatedAt": "2026-04-18T01:40:19.972Z"
+  },
+  {
+    "_id": "69e2e103be57a94f6266ba54",
+    "title": "Tableau électrique modernisé et domotique intégrée",
+    "excerpt": "Un projet technique discret mais essentiel pour gagner en sécurité et en confort quotidien.",
+    "body": "Mise à niveau complète, scénarios lumineux et pilotage simplifié dans un appartement en rénovation.",
+    "image": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&q=80",
+    "publishedAt": "2026-02-09",
+    "__v": 0,
+    "createdAt": "2026-04-18T01:40:19.980Z",
+    "updatedAt": "2026-04-18T01:40:19.980Z"
+  },
+  {
+    "_id": "69e2e309be57a94f6266ba82",
+    "title": "Nouvelle actualité ici",
+    "excerpt": "Résumé court",
+    "body": "Contenu détaillé",
+    "image": "/uploads/1776476863097-Soldat.webp",
+    "publishedAt": "2025-04-16",
+    "createdAt": "2026-04-18T01:48:58.183Z",
+    "updatedAt": "2026-04-18T01:48:58.183Z",
+    "__v": 0
+  },
+  {
+    "_id": "69e2e307be57a94f6266ba7c",
+    "title": "Nouvelle actualité ici",
+    "excerpt": "Résumé court",
+    "body": "Contenu détaillé",
+    "image": "/uploads/1776476863097-Soldat.webp",
+    "publishedAt": "2025-04-16",
+    "createdAt": "2026-04-18T01:48:55.973Z",
+    "updatedAt": "2026-04-18T01:48:55.973Z",
+    "__v": 0
+  }
+]

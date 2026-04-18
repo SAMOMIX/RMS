@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --rms-blue: #5d82a7;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-black antialiased;
+  font-family: Arial, Helvetica, sans-serif;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.055;
+  z-index: 0;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Cg fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M20 40h70v50h60v70h50v50h100'/%3E%3Cpath d='M35 210h80v-35h60v-70h45V35h90'/%3E%3Cpath d='M255 25v60h-50v40h-40v55h-60v90'/%3E%3Cpath d='M20 280h70v-40h60v-35h45v-40h95'/%3E%3Crect x='108' y='108' width='72' height='72' rx='0'/%3E%3Ccircle cx='35' cy='40' r='5'/%3E%3Ccircle cx='90' cy='40' r='5'/%3E%3Ccircle cx='150' cy='90' r='5'/%3E%3Ccircle cx='200' cy='160' r='5'/%3E%3Ccircle cx='300' cy='210' r='5'/%3E%3Ccircle cx='35' cy='210' r='5'/%3E%3Ccircle cx='255' cy='25' r='5'/%3E%3Ccircle cx='300' cy='25' r='5'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 420px 420px;
+  animation: circuits-drift 36s linear infinite;
+}
+
+body > * {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes circuits-drift {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 420px 420px;
+  }
+}
+
+::selection {
+  background: rgba(93, 130, 167, 0.22);
+  color: #000;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.985);
+  border: 2px solid #000;
+  box-shadow: 8px 8px 0 #000;
+}
+
+.panel {
+  @apply border-2 border-black bg-white;
+  background: rgba(255, 255, 255, 0.992);
+  box-shadow: 10px 10px 0 #000;
+}
+
+.section-shell {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.text-gradient {
+  color: var(--rms-blue);
+}
+
+.ring-line {
+  position: relative;
+}
+
+.ring-line::after {
+  display: none;
+}
+
+.prose-premium p {
+  @apply text-base leading-8 text-black;
+}
+
+.prose-premium strong {
+  @apply text-black;
+}
+
+.hover-lift {
+  transition: transform 220ms ease, box-shadow 220ms ease, background-color 220ms ease, color 220ms ease;
+}
+
+.hover-lift:hover {
+  transform: translate(-4px, -4px) scale(1.01);
+  box-shadow: 14px 14px 0 #000;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-x 28s linear infinite;
+}
+
+.marquee-reverse {
+  animation-direction: reverse;
+}
+
+@keyframes marquee-x {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
